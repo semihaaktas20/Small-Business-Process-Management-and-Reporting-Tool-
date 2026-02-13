@@ -1,0 +1,82 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7fafb;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  background-color: #efefef;
+  padding: 60px 70px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 600px;
+  height: 400px;
+  
+
+}
+.container h2 {
+  text-align: center;
+  margin-bottom: 60px;
+  color: #2f7ea9;
+}
+.order-form {
+  display: flex;
+  flex-direction: column; /* Form gruplarını alt alta dizer */
+  
+}
+
+.form-group {
+  display: flex;           /* Label ve input yan yana */
+  align-items: center;     /* Dikeyde ortala */
+  gap: 10px;               /* Label ve input arası boşluk */
+  margin-bottom: 20px;     /* Form grubunun altına boşluk */
+}
+
+.form-group label {
+  width: 120px;            /* Tüm label’lar aynı genişlikte */
+  text-align: center;       /* Yazıyı sağa hizala */
+}
+
+.form-group input {
+  padding: 5px 10px;
+  font-size: 16px;
+  width: 450px;            /* Input genişliği */
+}
+
+
+button {
+  width: 80%;
+  background-color: #10cf1a;
+  color: white;
+  padding: 16px;
+  margin-top: 80px;
+  border: none;
+  border-radius: 35px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+
+  /* Ortalamak için kritik satırlar */
+  display: block;           /* Inline değil, block element olsun */
+  margin-left: auto;        /* Soldan otomatik boşluk */
+  margin-right:0%;       /* Sağdan otomatik boşluk */
+}
+button:hover {
+  background-color: #45a049;
+  icon:
+}
+
+/* Mesaj alanı */
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
